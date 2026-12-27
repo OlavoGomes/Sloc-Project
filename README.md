@@ -120,5 +120,5 @@ Rather than relying on fragile regular expressions to detect comments, `sloc` sc
 
 ## Authors
 
-- **Gabriel José de Brito Turolla Fernandes** — [GitHub](https://github.com/Turolla-cs) · [LinkedIn](https://www.linkedin.com/in/gabriel-turolla)
-- **Olavo Henrique Duarte Gomes** — [GitHub](https://github.com/OlavoGomes) · [LinkedIn](www.linkedin.com/in/olavogomesdev)
+- **Gabriel José de Brito Turolla Fernandes** — [GitHub](https://github.com/Turolla-cs) · [LinkedIn](https://www.google.com/search?q=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fgabriel-turolla)
+- **Olavo Henrique Duarte Gomes** — [GitHub](https://github.com/OlavoGomes) · [LinkedIn](https://www.google.com/search?q=https%3A%2F%2Fwww.linkedin.com%2Fin%2Folavogomesdev)
